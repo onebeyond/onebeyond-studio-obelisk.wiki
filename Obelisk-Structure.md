@@ -1,4 +1,3 @@
-[[_TOC_]]
 ## OneBeyond.Studio.Domain
 The project is intended to contain your system's domain logic. The responsibility of the domain logic is to maintain system's data consistency from business point of view. Due to that fact, the domain project usually contains only code involved in command execution as this is the only mean to break the consistency. Each feature folder under the domain project generally contains classes for the domain entities, aggregate roots, value objects, commands and domain events. In the ideal world (as there are always exceptions in practice), every command affects only a single aggregate root, and this finds reflection on the methods of the latter:
 ```csharp
