@@ -18,7 +18,7 @@ Based on the `Onion Architecture`, the domain code does not have any dependencie
 ## OneBeyond.Studio.Application
 The main reponsibility of this project is connecting the domain layer with system's external dependencies via a set of interfaces. It is expected the connection is implemented by means of command handlers. Each command handler dependencies outline which services are required for implementing a piece of functionality. Quite often, one of such services is a repository which is used for loading an aggregate root from storage (external dependency) and placing its updated state back.
 ```csharp
-internal sealed class DoSomethingHandler : IRequestHandler<DoSomething, bool>
+internal sealed class DoSomethingHandler : IRequestHandler<DoSomething, Unit>
 {
     public DoSomethingHandler(
         IMyAggregateRootRepository repository, /* This is the connection to external world */
@@ -26,7 +26,7 @@ internal sealed class DoSomethingHandler : IRequestHandler<DoSomething, bool>
         )
     {}
 
-    public async Task<bool> Handle(DoSomething command, CancellationToken cancellationToken)
+    public async Task<Unit> Handle(DoSomething command, CancellationToken cancellationToken)
     {
         var aggregateRoot = await this.repository.GetAsync(command.Id, cancellationToken); // Load an AR
         var someData = await this.service.GetSomeDataAsync(cancellationToken);             // Get some other data
@@ -34,6 +34,8 @@ internal sealed class DoSomethingHandler : IRequestHandler<DoSomething, bool>
         aggregateRoot.Apply(command, someData);                                            // Modify the AR
 
         await this.repository.UpdateAsync(aggregateRoot, cancellationToken);               // Put the AR back
+
+        return Unit.Value; 
     }
 }
 ```
