@@ -14,3 +14,4 @@
    * [OneBeyond.Studio.Obelisk.WebApi](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-Structure#onebeyondstudioobeliskwebapi--onebeyondstudioobeliskworkers)
    * [OneBeyond.Studio.Obelisk.Workers](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-Structure#onebeyondstudioobeliskwebapi--onebeyondstudioobeliskworkers)
    * [OneBeyond.Studio.Obelisk.XXX.Tests](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-Structure#onebeyondstudioobeliskxxxtests)
+* [Obelisk DevOps Pipelines](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-DevOps-Pipelines)
