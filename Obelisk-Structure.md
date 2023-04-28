@@ -54,9 +54,6 @@ This project is supposed to have implementations for the interfaces introduced b
 - exposing the system's functionality to consumers like SPA, mobile app, messaging. For this, the presentation layer translates incoming data whether it is from HTTP request or some message broker into commands and queries and submits them to the application layer. The template includes some base classes for ASP.Net controllers exposing functionality for HTTP requests as well as implementation of Azure Function receiving domain events and dispatching them to the registered handlers.
 - NB: The WebApi still contains legacy support for a hybrid razor page/SPA front end approach. This is being deprecated in favour of the separate .WebUI project
 
-## OneBeyond.Studio.Obelisk.WebUI
-This is a completely standalone SPA based, intended to remove the SPA/razor page bootstrap approach historically used in the .WebApi project.
-
 ## OneBeyond.Studio.Obelisk.XXX.Tests
 &nbsp;&nbsp;&nbsp;The template containes a single project `OneBeyond.Studio.Obelisk.Domain.Tests` intended for testing code from the domain layer, i.e., all its SUTs should be located in the `OneBeyond.Studio.Obelisk.Domain` project. All the other test projects are supposed to be named accordingly.
 
