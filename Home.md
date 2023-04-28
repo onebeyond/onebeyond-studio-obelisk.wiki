@@ -7,4 +7,4 @@
 # Documentation 
 
 * [Project Principles](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Project-Principles)
-
+* [Obelisk Structure](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-Structure)
