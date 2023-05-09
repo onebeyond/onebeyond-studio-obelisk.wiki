@@ -12,7 +12,7 @@ The `Onion/Clean Architecture` stems from the `Hexagonal Architecture` which aim
 
 Each of the above projects is mapped to the corresponding layer of the `Onion/Clean Architecture`:
 <p align="center">
-    <img src="https://github.com/onebeyond/onebeyond-studio-obelisk/blob/main/OnionArchitecture.png" width="700" alt="Onion or Clean Architecture" />
+    <img src="https://github.com/onebeyond/onebeyond-studio-obelisk/blob/main/images/OnionArchitecture.png" width="700" alt="Onion or Clean Architecture" />
 </p>
 
 
