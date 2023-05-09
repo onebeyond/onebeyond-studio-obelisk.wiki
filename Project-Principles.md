@@ -18,12 +18,12 @@ Each of the above projects is mapped to the corresponding layer of the `Onion/Cl
 
 The `Vertical Slices` architecture, looks at the system from another perspective and focuses on the end-to-end implementation of a specific feature, grouping implementation details as close to each other as possible. Under each of the above projects you can find a folder called `Features` containing implementation of one or another vertical slice on a specific layer. Following this approach allows you to structure your system in a microservice like way with the only difference that all the services are hosted in the same process. This does have the added benefit of making future separation of services simpler.
 <p align="center">
-    <img src="https://github.com/onebeyond/onebeyond-studio-obelisk/blob/main/VerticalSlices.png" width="700" alt="Feature Slice example" />
+    <img src="https://github.com/onebeyond/onebeyond-studio-obelisk/blob/main/images/VerticalSlices.png" width="700" alt="Feature Slice example" />
 </p>
 
 Any feature implementation is comprised of a set of commands and queries which can be executed against the system to obtain a desired behaviour, and this is where `CQS` comes into play. It allows you to implement handling of each request to the system in an isolated manner where each handler depends only on components required for processing the request. It binds action and reaction at a very granular level. For each feature implementation you can find a set of command and query handlers. The `CQS` should not be confused with `CQRS` which is a subset of the former. It makes use of command and query separation, but adds up a separation of data models, i.e., data affected by execution of commands lives separately from the data used for serving queries.
 <p align="center">
-    <img src="https://github.com/onebeyond/onebeyond-studio-obelisk/blob/main/CQS.png" width="700" alt="High level write sides" />
+    <img src="https://github.com/onebeyond/onebeyond-studio-obelisk/blob/main/images/CQS.png" width="700" alt="High level write sides" />
 </p>
 
 Even though the entire concept outlines some layers it does not mean that it makes sense to have all of them all the time. One of the advantages of using `Vertical Slices` is that for implementing one feature you can go with all the layers in place, whereas for implementing the other you can go just with some of them due to the independent nature of the features.
