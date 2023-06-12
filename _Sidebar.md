@@ -9,4 +9,5 @@
    * [OneBeyond.Studio.Obelisk.XXX.Tests](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-Structure#onebeyondstudioobeliskxxxtests)
 * [Obelisk DevOps Pipelines](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-DevOps-Pipelines)
 * [Obelisk Azure Infrastructure](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-Azure-Infrastructure)
+* [Obelisk Development Setup](https://github.com/onebeyond/onebeyond-studio-obelisk/wiki/Obelisk-Development-Setup)
 
