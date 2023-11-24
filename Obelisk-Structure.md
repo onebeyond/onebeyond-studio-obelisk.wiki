@@ -16,7 +16,7 @@ public sealed class MyAggregateRoot : Entity<Guid>
 Based on the `Onion Architecture`, the domain code does not have any dependencies on external systems. This is why it is easy to write unit tests for each class you have in this project.
 
 ## OneBeyond.Studio.Application
-The main reponsibility of this project is connecting the domain layer with system's external dependencies via a set of interfaces. It is expected the connection is implemented by means of command handlers. Each command handler dependencies outline which services are required for implementing a piece of functionality. Quite often, one of such services is a repository which is used for loading an aggregate root from storage (external dependency) and placing its updated state back.
+The main responsibility of this project is connecting the domain layer with system's external dependencies via a set of interfaces. It is expected the connection is implemented by means of command handlers. Each command handler dependencies outline which services are required for implementing a piece of functionality. Quite often, one of such services is a repository which is used for loading an aggregate root from storage (external dependency) and placing its updated state back.
 ```csharp
 internal sealed class DoSomethingHandler : IRequestHandler<DoSomething, Unit>
 {
@@ -39,7 +39,7 @@ internal sealed class DoSomethingHandler : IRequestHandler<DoSomething, Unit>
     }
 }
 ```
-Another possible responsibility of this layer is implementing data fecthing aspect of the system via a set of queries and query handlers. By its structure they resemble commands and command handlers. Due to the fact they just fetch consistent data, they do not have any relation to the domain. Sometimes it is more efficient and convenient to implement queries straight on the infrastructure layer closer to the storage and eliminating abstractions of the application layer.
+Another possible responsibility of this layer is implementing data fetching aspect of the system via a set of queries and query handlers. By its structure they resemble commands and command handlers. Due to the fact they just fetch consistent data, they do not have any relation to the domain. Sometimes it is more efficient and convenient to implement queries straight on the infrastructure layer closer to the storage and eliminating abstractions of the application layer.
 
 Yet another possible responsibility of this layer is implementing side effects in the form of domain/integration event handlers. The idea is that one handler implements one side effect. For example, you might have one handler sending out some notifications via SignalR, another one via emails, etc. Translating domain events into integration ones and broadcasting the latter might be another example of such handler. Sometimes it is more convenient to initiate event handling on the presentation layer, especially in cases when the handling generates some command.
 
